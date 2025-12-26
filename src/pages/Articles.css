@@ -1,0 +1,219 @@
+/* =========================
+   ROOT WRAPPER (SCOPING)
+========================= */
+.dashboard {
+  min-height: 100vh;
+  background-color: hsl(220, 20%, 97%);
+  font-family: "Inter", system-ui, sans-serif;
+  color: hsl(224, 71%, 4%);
+}
+
+/* =========================
+   NAVBAR
+========================= */
+.dashboard .navbar {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  width: 100%;
+  border-bottom: 1px solid hsl(220, 13%, 91%);
+  background-color: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(8px);
+}
+
+.dashboard .navbar-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: flex;
+  height: 64px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+}
+
+.dashboard .navbar-title {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* =========================
+   SEARCH
+========================= */
+.dashboard .navbar-search {
+  flex: 1;
+  max-width: 420px;
+  margin: 0 32px;
+}
+
+.dashboard .search-input {
+  width: 100%;
+  height: 40px;
+  padding: 0 14px;
+  border-radius: 0.75rem;
+  border: 1px solid hsl(220, 13%, 91%);
+  background-color: hsl(220, 14%, 96%);
+  font-size: 14px;
+  outline: none;
+}
+
+.dashboard .search-input:focus {
+  border-color: hsl(239, 84%, 67%);
+  box-shadow: 0 0 0 3px hsla(239, 84%, 67%, 0.1);
+}
+
+/* =========================
+   NAV RIGHT
+========================= */
+.dashboard .navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.dashboard .badge {
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.dashboard .badge-admin {
+  background-color: hsla(239, 84%, 67%, 0.12);
+  color: hsl(239, 84%, 67%);
+}
+
+.dashboard .badge-reader {
+  background-color: hsl(220, 14%, 96%);
+  color: hsl(220, 9%, 46%);
+}
+
+.dashboard .btn {
+  padding: 8px 14px;
+  border-radius: 0.75rem;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.dashboard .btn-nav {
+  background: transparent;
+  color: hsl(220, 9%, 46%);
+}
+
+.dashboard .btn-nav:hover {
+  background-color: hsl(220, 14%, 96%);
+}
+
+/* =========================
+   MAIN CONTENT
+========================= */
+.dashboard .main {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 32px 24px;
+}
+
+/* =========================
+   PAGE HEADER
+========================= */
+.dashboard .page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 32px;
+}
+
+.dashboard .page-title {
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.dashboard .page-subtitle {
+  color: hsl(220, 9%, 46%);
+  margin-top: 4px;
+}
+
+.dashboard .btn-primary {
+  background-color: hsl(239, 84%, 67%);
+  color: white;
+  font-weight: 600;
+  box-shadow: 0 6px 14px hsla(239, 84%, 67%, 0.25);
+}
+
+.dashboard .btn-primary:hover {
+  background-color: hsl(239, 84%, 60%);
+  transform: translateY(-1px);
+}
+
+/* =========================
+   ARTICLE GRID
+========================= */
+.dashboard .article-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+/* =========================
+   ARTICLE CARD
+========================= */
+.dashboard .article-card {
+  background-color: white;
+  border-radius: 0.75rem;
+  border: 1px solid hsl(220, 13%, 91%);
+  padding: 20px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.dashboard .article-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.08);
+}
+
+.dashboard .article-title {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.dashboard .article-description {
+  font-size: 14px;
+  color: hsl(220, 9%, 46%);
+}
+
+/* =========================
+   EMPTY STATE
+========================= */
+.dashboard .empty-state {
+  text-align: center;
+  padding: 80px 20px;
+  color: hsl(220, 9%, 46%);
+  font-size: 16px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+  .dashboard .navbar-search {
+    display: none;
+  }
+
+  .dashboard .page-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+}
+.login-card,
+.article-container,
+.create-container {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(6px);
+  position: relative;
+  z-index: 1;
+}

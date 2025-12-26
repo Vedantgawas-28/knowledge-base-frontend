@@ -1,0 +1,179 @@
+/* Root */
+.create-page {
+  min-height: 100vh;
+  background-color: hsl(220, 20%, 97%);
+  font-family: "Inter", system-ui, sans-serif;
+  color: hsl(224, 71%, 4%);
+}
+
+/* Navbar */
+.create-navbar {
+  position: sticky;
+  top: 0;
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid hsl(220, 13%, 91%);
+  padding: 16px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Container */
+.create-container {
+  max-width: 800px;
+  margin: 40px auto;
+  background: white;
+  border-radius: 12px;
+  padding: 40px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+}
+
+/* Header */
+.create-title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.create-subtitle {
+  font-size: 14px;
+  color: hsl(220, 9%, 46%);
+  margin-bottom: 32px;
+}
+
+/* Form */
+.create-form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-group label {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid hsl(220, 13%, 91%);
+  font-size: 14px;
+  font-family: inherit;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: hsl(239, 84%, 67%);
+  box-shadow: 0 0 0 3px hsla(239, 84%, 67%, 0.1);
+}
+
+/* Actions */
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+/* Buttons */
+.btn-outline {
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: 1px solid hsl(220, 13%, 91%);
+  background: white;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.btn-outline:hover {
+  background: hsl(220, 14%, 96%);
+}
+
+.btn-primary {
+  padding: 8px 18px;
+  border-radius: 8px;
+  border: none;
+  background-color: hsl(239, 84%, 67%);
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-primary:hover {
+  background-color: hsl(239, 84%, 60%);
+}
+
+.btn-primary:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .create-container {
+    margin: 24px 16px;
+    padding: 24px;
+  }
+
+  .create-title {
+    font-size: 22px;
+  }
+}
+.login-card,
+.article-container,
+.create-container {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(6px);
+  position: relative;
+  z-index: 1;
+}
+.page-wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 80px 16px; /* top & bottom spacing */
+  position: relative;
+  z-index: 1;
+}
+
+/* Your existing card */
+.create-container {
+  width: 100%;
+  max-width: 900px;
+  background: rgba(255, 255, 255, 0.96);
+  border-radius: 12px;
+  padding: 32px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+}
+.page-wrapper::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 120px;
+  background: linear-gradient(
+    to bottom,
+    transparent,
+    rgba(255, 255, 255, 0.8)
+  );
+  pointer-events: none;
+}

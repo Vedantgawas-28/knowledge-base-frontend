@@ -1,0 +1,121 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.login-body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background: linear-gradient(135deg, hsl(220, 20%, 97%) 0%, hsl(220, 25%, 94%) 100%);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  color: hsl(222, 47%, 11%);
+}
+
+.login-container {
+  width: 100%;
+  max-width: 28rem;
+  animation: slideUp 0.5s ease-out forwards;
+}
+
+.login-card {
+  background: white;
+  border-radius: 0.75rem;
+  box-shadow: 0 4px 6px -1px hsl(220, 20%, 10%, 0.04),
+              0 2px 4px -2px hsl(220, 20%, 10%, 0.06);
+  padding: 2rem 2.5rem;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.icon-wrapper {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 3.5rem;
+  height: 3.5rem;
+  border-radius: 0.75rem;
+  background: hsl(239, 84%, 67%, 0.1);
+  margin-bottom: 1rem;
+}
+
+.header h1 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.header p {
+  color: hsl(220, 9%, 46%);
+  font-size: 0.875rem;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.input-wrapper {
+  position: relative;
+}
+
+.input {
+  width: 100%;
+  height: 3rem;
+  padding: 0 1rem 0 2.75rem;
+  border: 1px solid hsl(220, 13%, 91%);
+  border-radius: 0.5rem;
+  background: hsl(220, 14%, 96%, 0.5);
+  font-size: 0.9375rem;
+}
+
+.input:focus {
+  outline: none;
+  background: white;
+  border-color: hsl(239, 84%, 67%);
+  box-shadow: 0 0 0 3px hsl(239, 84%, 67%, 0.1);
+}
+
+.login-btn {
+  width: 100%;
+  height: 3rem;
+  border: none;
+  border-radius: 0.5rem;
+  background: hsl(239, 84%, 67%);
+  color: white;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.login-btn.loading {
+  opacity: 0.7;
+}
+
+.error-message {
+  text-align: center;
+  padding: 0.5rem;
+  background: hsl(0, 84%, 60%, 0.1);
+  color: hsl(0, 84%, 60%);
+  font-size: 0.875rem;
+  border-radius: 0.5rem;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
